@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+    font-family: Arial;
+}
+
+.menu{
+    list-style: none;
+    background: green;
+    padding: 0;
+    margin: 0;
+}
+
+.menu li{ 
+    display: inline-block;
+    position: relative;
+}
+
+.menu li a{
+    display: block;
+    padding: 15px 25px;
+    color: white;
+    text-decoration: none;
+}
+
+.menu li:hover{
+    background: darkgreen;
+}
+
+/* First Dropdown */
+
+.submenu{
+    display: none;
+    position: absolute;
+    background: lightgray;
+    list-style: none;
+    padding: 0;
+}
+
+.submenu li{
+    display: block;
+}
+
+.dropdown:hover .submenu{
+    display: block;
+}
+
+/* Second Dropdown */
+
+.submenu2{
+    display: none;
+    position: absolute;
+    left: 100%;
+    top: 0;
+    background: lightgray;
+    list-style: none;
+    padding: 0;
+}
+
+.dropdown2:hover .submenu2{
+    display: block;
+}
+
+.submenu2 li a{
+    color: black;
+}
+
+/* Highlight IT */
+
+.submenu2 li:last-child{
+    background: red;
+}
+    </style>
+</head>
+
+<body>
+    <ul class="menu">
+        <li><a href="#">Home</a></li>
+
+        <li class="dropdown">
+            <a href="#">Department</a>
+
+            <ul class="submenu">
+                <li><a href="#">BVM</a></li>
+
+                <li class="dropdown2">
+                    <a href="#">Engineering </a>
+
+                    <ul class="submenu2">
+                        <li><a href="#">IT</a></li>
+                        <li><a href="#">CP</a></li>
+                        <li><a href="#">CE</a></li>
+                        <li><a href="#">ME</a></li>
+                        <li><a href="#">EC</a></li>
+                    </ul>
+
+                </li>
+
+                <li><a href="#">MBA</a></li>
+            </ul>
+
+        </li>
+
+        <li><a href="#">Contact Us</a></li>
+        <li><a href="#">About Us</a></li>
+
+    </ul>
+
+
+</body>
+
+</html>
